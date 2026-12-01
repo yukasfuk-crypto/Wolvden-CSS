@@ -1,0 +1,195 @@
+
+h1 {
+    font-size: 80px;
+    text-align: center;
+    font-family: 'Moul', cursive;
+    color: #1f160b;
+    
+ 
+}
+.h1, h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+body {
+    background-color: #000;
+    background-image: url(https://i.pinimg.com/736x/3b/30/13/3b30134771d070e17b86a3ac6a01c9fe.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+body {
+    margin: 0;
+    font-family: 'Ephesis', cursive;
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #ccc;
+    text-align: left;
+    background-color: #333;
+}
+#main {
+    background: #847c58a1;
+    padding-top: 1rem;
+}
+#sidebar {
+    position: relative;
+    padding-top: 15px;
+    background: #5a523ba1;
+}
+#header .navbar-main {
+    position: relative;
+    background-color: #271e16;
+    min-height: 56px;
+}
+.table th {
+    color: #fff;
+    background-color: #271e16;
+}
+#header .navbar-status {
+    background-color: #69563b94;
+    color: #c0d6e0;
+    height: 37px;
+}
+#header .breadcrumb-nav .breadcrumb {
+    margin-bottom: 0;
+    padding: .5rem 1rem;
+    background-color: #bda27c94;
+}
+.nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+    color: #fff;
+    background-color: #16100b;
+    border-color: #000 #000 #000;
+}
+a {
+    color: #fff;
+    text-decoration: none;
+    background-color: #fff0;
+}
+.btn-info {
+    border-bottom-color: #271e16;
+}
+.btn-group-sm>.btn, .btn-sm {
+    font-size: .813rem;
+}
+.btn {
+    border: 0;
+    border-bottom: 2px solid #000;
+    padding: .375rem .75rem .3rem;
+}
+.btn-info {
+    color: #fff;
+    background-color: #100b08;
+    border-color: #000;
+}
+body {
+    margin: 0;
+    font-family: Roboto, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, sans-serif;
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #fff;
+    text-align: center;
+    background-color: #333;
+}
+img[src$="packdynasty.png"] {
+    content: url("https://i.pinimg.com/1200x/96/fa/ab/96faab74e147f299a29331bc838a407a.jpg");
+}
+img[src$="packoverview.png"] {
+    content: url("https://i.pinimg.com/736x/93/b9/ce/93b9ce942788a5443e0220419d9e6929.jpg");
+    }
+img[src$="breeding.png"] {
+    content: url("https://i.pinimg.com/736x/fa/ea/e4/faeae4ee3a9da4c8ea846a6c908e15fa.jpg");
+    }
+img[src$="pupsitting.png"] {
+    content: url("https://i.pinimg.com/736x/29/c9/d3/29c9d3db7292e9f8c7fdf639d561c823.jpg");
+    }
+img[src$="nesting.png"] {
+    content: url("https://i.pinimg.com/1200x/e4/1a/a2/e41aa25874baecdad73b3f1871686f03.jpg");
+    }
+img[src$="socializing.png"] {
+    content: url("https://i.pinimg.com/736x/ed/9a/58/ed9a58c1d8e700fb6c7383fe4ed2a0ca.jpg");
+    }
+ .table td {
+    border: 0;
+      background-color: #271e1682 !important;
+}
+.bg-light, .btn-light {
+    background: ##271e16 !important;
+    color: #ccc;
+}
+.bg-dark {
+    background-color: #473324  !important;
+}
+input.form-control, input.form-control:focus, select.form-control, select.form-control:focus, textarea.form-control, textarea.form-control:focus {
+    background-color: #271e16;
+    border-color: #000;
+    color: #ccc;
+}
+#sidebar .card-body {
+    padding: 1rem;
+    background-color: #271e16!important;
+}
+.card-header {
+    padding: .75rem 1.25rem;
+    margin-bottom: 0;
+    color: inherit;
+    background-color: #271e16;
+    border-bottom: 1px solid rgba(0, 0, 0, .125);
+}
+.pl-1, .px-1 {
+    padding-left: .25rem !important;
+    background-color: #100c08;
+}
+.alert-danger {
+    background: #271e16;
+    border-color: #ccc;
+    color: hsla(0, 0%, 100%, .8);
+}.btn-warning {
+    color: #efefef;
+    background-color: #271e16;
+    border-color: #0f0f0d;
+}
+.bg-warning {
+    background-color: #d8c797 !important;
+}
+.bg-danger {
+    background-color: #998858 !important;
+}
+.bg-info {
+    background-color: #665831 !important;
+}
+.bg-success {
+    background-color: #0c0903 !important;
+}
+    .bg-primary {
+    background-color: #847447 !important;
+}
+.col-sm-7 img {
+  border: 10px solid #271e16;
+  border-radius: 8px;
+    }
+    .featured-wolf img {
+  border: 5px solid #71665e;
+  border-radius: 50%;
+      }  
+.text-danger {
+    color: #fff !important;
+
+}
+.card-body {
+    background-color: #271e16;
+    border-radius: 5px;
+}
+#header .breadcrumb-nav {
+    background-color: #bea47c;
+}
+.bg-light, .btn-light {
+    background: #100b08 !important;
+    color: #ccc;
+}
+.alert-info {
+    background: #271e16;
+    border-color: #100c08;
+    color: hsla(0, 0%, 100%, .8);
+}
