@@ -1,0 +1,208 @@
+
+h1 {
+    font-size: 80px;
+    text-align: center;
+    font-family: 'Moul', cursive;
+    color: #000;
+     text-shadow:  
+    -2px -2px 0 #2a420e,2px -2px 0 #2a420e, -2px  2px 0 #2a420e,  2px  2px 0 #2a420e
+ 
+}
+#header .navbar-main .nav-link .fa {
+    width: 1.25rem;
+    height: 20px;
+    position: relative;
+    top: -1px;
+    font-size: 1rem;
+    color: #000;
+    margin-right: .35rem;
+    text-align: center;
+}
+.h1, h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+body {
+    background-color: #000;
+    background-image: url(https://media.discordapp.net/attachments/709544848092430337/1577792936484278343/image.png?ex=6b11d9ae&is=6b10882e&hm=8e82006f8993e4930ee5948b7b49e7f398e1216480ee976de51171a48844ef8d&format=webp&quality=lossless);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+body {
+    margin: 0;
+    font-family: 'Ephesis', cursive;
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #ccc;
+    text-align: left;
+    background-color: #333;
+}
+#main {
+    background: #769635a3;
+    padding-top: 1rem;
+}
+#sidebar {
+    position: relative;
+    padding-top: 15px;
+    background: #769635a3;
+    }
+  
+#header .navbar-main {
+    position: relative;
+    background-color: #628027;
+    min-height: 56px;
+}
+.table th {
+    color: #fff;
+    background-color: #243317;
+}
+#header .navbar-status {
+    background-color: #95a751;
+    color: #c0d6e0;
+    height: 37px;
+}
+#header .breadcrumb-nav .breadcrumb {
+    margin-bottom: 0;
+    padding: .5rem 1rem;
+    background-color: #000;
+}
+.nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+    color: #fff;
+    background-color: #000;
+    border-color: #6baa25 #6baa25 #6baa25;
+}
+a {
+    color: #fff;
+    text-decoration: none;
+    background-color: #fff0;
+}
+.btn-info {
+    border-bottom-color: #628027;
+}
+.btn-group-sm>.btn, .btn-sm {
+    font-size: .813rem;
+}
+.btn {
+    border: 0;
+    border-bottom: 2px solid #000;
+    padding: .375rem .75rem .3rem;
+}
+.btn-info {
+    color: #fff;
+    background-color: #100b08;
+    border-color: #000;
+}
+body {
+    margin: 0;
+    font-family: Roboto, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, sans-serif;
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #fff;
+    text-align: center;
+    background-color: #333;
+}
+img[src$="packdynasty.png"] {
+    content: url("https://file.garden/asxDfINVjzeUoey0/Screenshot%202026-12-02%2012.31.15%20PM.png");
+}
+img[src$="packoverview.png"] {
+    content: url("https://file.garden/asxDfINVjzeUoey0/Screenshot%202026-12-02%2012.31.07%20PM.png");
+    }
+img[src$="breeding.png"] {
+    content: url("https://file.garden/asxDfINVjzeUoey0/Screenshot%202026-12-02%2012.30.55%20PM.png");
+    }
+img[src$="pupsitting.png"] {
+    content: url("https://file.garden/asxDfINVjzeUoey0/Screenshot%202026-12-02%2012.30.35%20PM.png");
+    }
+img[src$="nesting.png"] {
+    content: url("https://file.garden/asxDfINVjzeUoey0/Screenshot%202026-12-02%2012.32.04%20PM.png");
+    }
+img[src$="socializing.png"] {
+    content: url("https://file.garden/asxDfINVjzeUoey0/Screenshot%202026-12-02%2012.31.47%20PM.png");
+    }
+ .table td {
+    border: 0;
+      background-color: #3a4d1385 !important;
+}
+.bg-light, .btn-light {
+    background: ##628027 !important;
+    color: #ccc;
+}
+.bg-dark {
+    background-color: #749434  !important;
+}
+input.form-control, input.form-control:focus, select.form-control, select.form-control:focus, textarea.form-control, textarea.form-control:focus {
+    background-color: #2e3c13;
+    border-color: #000;
+    color: #ccc;
+}
+#sidebar .card-body {
+    padding: 1rem;
+    background-color: #2e3c13!important;
+}
+.card-header {
+    padding: .75rem 1.25rem;
+    margin-bottom: 0;
+    color: inherit;
+    background-color: #628027;
+    border-bottom: 1px solid rgba(0, 0, 0, .125);
+}
+.pl-1, .px-1 {
+    padding-left: .25rem !important;
+    background-color: #000;
+}
+.alert-danger {
+    background: #628027;
+    border-color: #ccc;
+    color: hsla(0, 0%, 100%, .8);
+}.btn-warning {
+    color: #efefef;
+    background-color: #628027;
+    border-color: #0f0f0d;
+}
+.bg-warning {
+    background-color: #b6db6d !important;
+}
+.bg-danger {
+    background-color: #e0d926 !important;
+}
+.bg-info {
+    background-color: #f17a6f !important;
+}
+.bg-success {
+    background-color: #7f34a3 !important;
+}
+    .bg-primary {
+    background-color: #56bc55 !important;
+}
+.col-sm-7 img {
+  border: 10px solid #628027;
+  border-radius: 8px;
+    }
+    .featured-wolf img {
+  border: 5px solid #93b74d;
+  border-radius: 8px;
+      }  
+.text-danger {
+    color: #fff !important;
+
+}
+.card-body {
+    background-color: #3e5627;
+    border-radius: 5px;
+}
+#header .breadcrumb-nav {
+    background-color: #000;
+}
+.bg-light, .btn-light {
+    background: #000 !important;
+    color: #ccc;
+
+}
+.alert-info {
+    background: #628027;
+    border-color: #364814;
+    color: hsla(0, 0%, 100%, .8);
+}
